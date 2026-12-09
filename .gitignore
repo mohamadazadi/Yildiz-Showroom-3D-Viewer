@@ -1,0 +1,23 @@
+# Reference media (keep local only — not needed to run the viewer)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+*.webp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local packages / archives
+*.zip
+dist/
+release/
+
+# Local portable tools (not part of the project)
+.tools/
