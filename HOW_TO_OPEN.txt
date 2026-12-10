@@ -1,0 +1,42 @@
+Yildiz Showroom 3D Viewer — how to open
+=====================================
+
+IMPORTANT: Do NOT double-click the .html file.
+Chrome blocks 3D modules from local files (you will see "Loading..." forever).
+
+Correct way (PC):
+1) Unzip this folder anywhere.
+2) Double-click:  Open-Showroom-3D-Viewer.bat
+3) A black window opens and your browser shows the room.
+4) Keep that window open while viewing. Close it when finished.
+
+Needs internet once (loads the free Three.js library).
+
+-------------------------------------
+Open on PHONE (same Wi‑Fi)
+-------------------------------------
+1) On the PC, start Open-Showroom-3D-Viewer.bat and KEEP IT OPEN.
+2) In the black window, find the line "Phone (same Wi-Fi as this PC)".
+3) On your phone (connected to the SAME Wi‑Fi as the PC), open Safari or Chrome.
+4) Type the Phone link exactly (example looks like):
+     http://192.168.1.23:17865/viewer/Yildiz-Showroom-3D.html
+5) Drag with one finger to orbit, pinch to zoom.
+
+If the phone cannot connect:
+- Phone and PC must be on the same Wi‑Fi (not guest / mobile data).
+- Right‑click Open-Showroom-3D-Viewer.bat → Run as administrator, then try again.
+- Windows may ask to allow network access — click Allow.
+- PC sleep will drop the link — keep the PC awake.
+
+Controls:
+- Drag = rotate
+- Scroll / pinch = zoom
+- Click a door = open/close (both open inward along the 6 m wall)
+- Click a color on the table = change sofa fabric color
+- Bottom-right panel:
+    Close-up sofa / Room overview / Toggle both doors / Show sizes
+
+Room: 9.00 x 3.20 m
+Furniture depth: 85 cm
+9 m wall: 5 x 1.40 m + 1.00×0.85 m corners
+6 m wall: 3 x 1.40 m with outer armrests

@@ -37,6 +37,15 @@ Use **`Yildiz-Showroom-3D-Viewer.zip`** (also in `release/`) — unzip, then dou
 
 Includes: modular sofas, inward-opening doors, clickable fabric colors on the table, optional size labels.
 
+### Open on a phone
+
+1. Start **`Open-Showroom-3D-Viewer.bat`** on the PC and keep that window open.
+2. Phone and PC must be on the **same Wi‑Fi**.
+3. In the black window, copy the **Phone** link (LAN IP, not `127.0.0.1`).
+4. Open that link in the phone browser.
+
+If it fails, run the `.bat` as Administrator once and allow Windows Firewall.
+
 ## Notes
 
 Reference photos/videos used during modeling are intentionally **not** in the share zip.
