@@ -1,6 +1,12 @@
 # Yildiz Showroom 3D Viewer
 
-Private browser-based 3D architectural view of the modular showroom sofa layout.
+Browser-based 3D architectural view of the modular showroom sofa layout.
+
+## Open on phone / anywhere (no PC server)
+
+**GitHub Pages:** [https://mohamadazadi.github.io/Yildiz-Showroom-3D-Viewer/](https://mohamadazadi.github.io/Yildiz-Showroom-3D-Viewer/)
+
+Direct scene: [viewer/Yildiz-Showroom-3D.html](https://mohamadazadi.github.io/Yildiz-Showroom-3D-Viewer/viewer/Yildiz-Showroom-3D.html)
 
 ## What’s included
 
