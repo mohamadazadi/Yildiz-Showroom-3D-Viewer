@@ -21,9 +21,9 @@ python -m http.server 8765
 npx --yes serve -l 8765
 ```
 
-Then open: [http://127.0.0.1:8765/viewer/](http://127.0.0.1:8765/viewer/)
+Then open: [http://127.0.0.1:8765/viewer/Yildiz-Showroom-3D.html](http://127.0.0.1:8765/viewer/Yildiz-Showroom-3D.html)
 
-Or open `viewer/index.html` directly if your browser allows local Three.js CDN loading.
+Do not open the HTML file by double-click (Chrome blocks modules on `file://`).
 
 ## Controls
 
@@ -33,8 +33,10 @@ Or open `viewer/index.html` directly if your browser allows local Three.js CDN l
 
 ## Share with manager
 
-Use the packaged zip (`Yildiz-Showroom-3D-Viewer.zip`) — unzip and open `viewer/index.html` (or run a local server as above). No build step required.
+Use **`Yildiz-Showroom-3D-Viewer.zip`** (also in `release/`) — unzip, then double-click **`Open-Showroom-3D-Viewer.bat`**. No install required.
+
+Includes: modular sofas, inward-opening doors, clickable fabric colors on the table, optional size labels.
 
 ## Notes
 
-Reference photos/videos used during modeling are intentionally **not** in this repo.
+Reference photos/videos used during modeling are intentionally **not** in the share zip.

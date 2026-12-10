@@ -25,6 +25,9 @@ body {
   width: 100%;
   height: 100%;
   display: block;
+  touch-action: none; /* let OrbitControls own finger drag / pinch */
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .hud {
@@ -189,6 +192,26 @@ body {
   max-width: min(70vw, 320px);
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* Per-module size chips — hidden until "Show sizes" is on.
+   Wall description chips (.label-chip without .dim) stay visible. */
+.labels:not(.dims-on) .label-chip.dim {
+  display: none !important;
+}
+
+.label-chip.dim {
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 550;
+  background: rgba(28, 26, 24, 0.72);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+}
+
+.panel-body button.is-active {
+  background: #2c2a27;
+  color: #f7f3ec;
+  border-color: #2c2a27;
 }
 
 .hint {
